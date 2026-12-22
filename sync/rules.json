@@ -1,0 +1,75 @@
+{
+  "labels": {
+    "must": [
+      "Must Know",
+      "You must know",
+      "High Yield",
+      "Important"
+    ],
+    "personal": [
+      "Personal Notes",
+      "Personal Note",
+      "My notes",
+      "Self notes"
+    ]
+  },
+  "substances": {
+    "alcohol": [
+      "alcohol",
+      "ethanol",
+      "alcoholic beverages",
+      "drinking",
+      "binge drinking"
+    ],
+    "thc": [
+      "THC",
+      "cannabis",
+      "marijuana",
+      "marihuana",
+      "weed",
+      "tetrahydrocannabinol"
+    ],
+    "nicotine": [
+      "nicotine",
+      "tobacco",
+      "cigarette",
+      "cigarettes",
+      "smoking",
+      "smoke",
+      "vaping",
+      "vape",
+      "secondhand smoke",
+      "e-cigarette"
+    ]
+  },
+  "ambiguous": [
+    "drinking",
+    "weed",
+    "smoke"
+  ],
+  "excludeAlcohol": [
+    "functional groups?",
+    "primary alcohols?",
+    "secondary alcohols?",
+    "tertiary alcohols?",
+    "oxidation of alcohols?",
+    "IUPAC",
+    "alkoxides?",
+    "alcohol functional group"
+  ],
+  "physiology": [
+    "consumption",
+    "intake",
+    "ethanol metabolism",
+    "blood",
+    "liver",
+    "pregnan",
+    "dependen",
+    "withdrawal",
+    "intoxicat",
+    "drinking",
+    "health",
+    "risk",
+    "expos"
+  ]
+}

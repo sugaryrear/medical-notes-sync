@@ -1,0 +1,16 @@
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+cryptography==51.0.1
+google-auth==2.63.5
+google-auth-oauthlib==1.5.0
+idna==3.22
+oauthlib==4.0.1
+Pillow==12.3.0
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+pycparser==3.12
+pywin32==312
+requests==2.34.2
+requests-oauthlib==2.0.0
+urllib3==2.8.0
